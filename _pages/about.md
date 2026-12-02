@@ -5,9 +5,17 @@ excerpt: "About me"
 author_profile: true
 ---
 
-I am a fourth-year Ph.D. Student in the Robotics Perception and Learning Lab (RIPL) at <img src="{{ 'images/gt.png' | relative_url }}" alt="Georgia Tech logo" class="logo"> [Georgia Tech](https://ml.gatech.edu/), advised by Prof. [Zsolt Kira](https://faculty.cc.gatech.edu/~zk15/). My research aims to improve the generalizability of foundation models, especially Vision–Language Models (VLMs). I am particularly interested in robust fine-tuning, reasoning, VLM-as-Judge and Vision–Language–Action Models (VLAs).
+I am a fourth-year Ph.D. Student in the Robotics Perception and Learning Lab (RIPL) at <img src="{{ 'images/gt.png' | relative_url }}" alt="Georgia Tech logo" class="logo"> [Georgia Tech](https://ml.gatech.edu/), advised by Prof. [Zsolt Kira](https://faculty.cc.gatech.edu/~zk15/).
 
-During Summer 2026, I am a Research Scientist Intern at <img src="{{ 'images/adobe.png' | relative_url }}" alt="Adobe logo" class="logo"> [Adobe Research](https://research.adobe.com/), working with Dr. [Kushal Kafle](https://research.adobe.com/person/kushal-kafle/) on VLM-as-Judge.
+My research focuses on post-training and evaluating vision–language models (VLMs) and embodied foundation models, with an emphasis on robustness, generalization, and reliability. I study how these models adapt to new tasks and environments, and how to evaluate their capabilities and behavior. My interests include robust fine-tuning, reasoning, VLM-as-judge, robotic manipulation and planning, and agentic systems.
+
+<div class="notice--info" markdown="1">
+
+📣 **I am actively seeking research internships for Spring and Summer 2027**, focusing on **post-training for VLMs and embodied foundation models, as well as agentic systems**. Please [get in touch](mailto:chuang475@gatech.edu) if there's a potential fit!
+
+</div>
+
+During Summer and Fall 2026, I was a Research Scientist Intern at <img src="{{ 'images/adobe.png' | relative_url }}" alt="Adobe logo" class="logo"> [Adobe Research](https://research.adobe.com/), working with Dr. [Kushal Kafle](https://research.adobe.com/person/kushal-kafle/) on VLM-as-Judge.
 
 During Spring and Summer 2023, I was a Research Scientist Intern at <img src="{{ 'images/microsoft.png' | relative_url }}" alt="Microsoft logo" class="logo"> [Microsoft Research Asia](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/), working on AI4Science.
 
