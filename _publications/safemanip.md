@@ -4,7 +4,7 @@ collection: publications
 permalink: /publications/safemanip
 excerpt: 'SafeManip is a property-driven benchmark for evaluating temporal safety properties in robotic manipulation using Linear Temporal Logic over finite traces.'
 date: 2026-05-12
-venue: 'arXiv'
+venue: 'In submission'
 paperurl: 'https://arxiv.org/abs/2605.12386'
 authors: '<strong>Chengyue Huang*</strong>, Khang Vo Huynh*, Mellon M. Zhang, Sebastian Elbaum, Zsolt Kira, Lu Feng'
 header:

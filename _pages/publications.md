@@ -10,12 +10,16 @@ wide_archive: true
 
 <div class="publication-list">
   {% assign current_year = "" %}
-  {% for post in site.publications reversed %}
+  {% for publication_slug in site.data.publication_order %}
+    {% assign publication_path = "/publications/" | append: publication_slug %}
+    {% assign post = site.publications | where: "permalink", publication_path | first %}
+    {% if post %}
     {% assign post_year = post.date | date: "%Y" %}
     {% if post_year != current_year %}
       <h2 class="publication-year">{{ post_year }}</h2>
       {% assign current_year = post_year %}
     {% endif %}
     {% include publication-row.html post=post %}
+    {% endif %}
   {% endfor %}
 </div>
