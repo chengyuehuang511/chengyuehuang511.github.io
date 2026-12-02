@@ -35,7 +35,7 @@ News
 Selected Publications
 ======
 <div class="selected-publications">
-  {% assign selected_publications = "safemanip,maps,frames_vqa,digrap" | split: "," %}
+  {% assign selected_publications = "densecritic,ocelot,safemanip,maps,frames_vqa,digrap" | split: "," %}
   {% for selected_slug in selected_publications %}
     {% assign selected_path = "/publications/" | append: selected_slug %}
     {% assign selected_post = site.publications | where: "permalink", selected_path | first %}

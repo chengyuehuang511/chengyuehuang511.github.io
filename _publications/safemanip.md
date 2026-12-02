@@ -6,7 +6,7 @@ excerpt: 'SafeManip is a property-driven benchmark for evaluating temporal safet
 date: 2026-05-12
 venue: 'arXiv'
 paperurl: 'https://arxiv.org/abs/2605.12386'
-authors: '<strong>Chengyue Huang*</strong>, Khang Vo Huynh*, Sebastian Elbaum, Zsolt Kira, Lu Feng'
+authors: '<strong>Chengyue Huang*</strong>, Khang Vo Huynh*, Mellon M. Zhang, Sebastian Elbaum, Zsolt Kira, Lu Feng'
 header:
   teaser: SafeManip-teaser.png
 ---
