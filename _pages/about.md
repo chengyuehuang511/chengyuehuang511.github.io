@@ -11,7 +11,7 @@ My research focuses on post-training and evaluating vision–language models (VL
 
 <div class="notice--info" markdown="1">
 
-📣 **I am actively seeking research internships for Spring and Summer 2027**, focusing on **post-training for VLMs and embodied foundation models, as well as agentic systems**. Please [get in touch](mailto:chuang475@gatech.edu) if there's a potential fit!
+<i class="fas fa-bullhorn" aria-hidden="true"></i> **I am actively seeking research internships for Spring and Summer 2027**, focusing on **post-training for VLMs and embodied foundation models, as well as agentic systems**. Please [get in touch](mailto:chuang475@gatech.edu) if there's a potential fit!
 
 </div>
 
