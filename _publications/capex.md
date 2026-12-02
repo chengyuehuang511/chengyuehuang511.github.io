@@ -4,7 +4,7 @@ collection: publications
 permalink: /publications/capex
 excerpt: 'CAPEX uses execution experience to adapt when a foundation model observes, reasons, and replans, reducing the cost of autonomously collecting demonstrations for downstream robot policies.'
 date: 2026-09-26
-venue: 'arXiv'
+venue: 'In submission'
 paperurl: 'https://arxiv.org/abs/2609.33007'
 authors: 'Shivam Aarya, Zhang Xi-Jia, <strong>Chengyue Huang</strong>, Junhyun Kim, Huishu Xue, Hrishit Leen, Roman Yakunin, Animesh Garg, Zsolt Kira'
 header:
