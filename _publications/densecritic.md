@@ -12,7 +12,7 @@ header:
   full_figure: full/densecritic.png
   thumbnail_large: thumbnails/densecritic-large.webp
   thumbnail_large_width: 1600
-  thumbnail_large_height: 459
+  thumbnail_large_height: 460
   thumbnail: thumbnails/densecritic.webp
   teaser: densecritic-teaser.png
 ---
