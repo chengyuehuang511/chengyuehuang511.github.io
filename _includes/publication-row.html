@@ -42,9 +42,10 @@
 
     {% if publication.award %}<p class="publication-row__award">{{ publication.award }}</p>{% endif %}
 
-    {% if publication.paperurl %}
+    {% if publication.paperurl or publication.projecturl %}
       <p class="publication-row__links">
-        <a href="{{ publication.paperurl }}">Paper</a>
+        {% if publication.paperurl %}<a href="{{ publication.paperurl }}">Paper</a>{% endif %}
+        {% if publication.projecturl %}<a href="{{ publication.projecturl }}">Project</a>{% endif %}
       </p>
     {% endif %}
   </div>

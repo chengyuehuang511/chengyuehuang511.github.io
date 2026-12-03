@@ -6,6 +6,7 @@ excerpt: 'This paper introduces MAPS, a parameter-free, module-wise proximity sc
 date: 2026-02-01
 venue: 'CVPR'
 paperurl: 'https://arxiv.org/abs/2511.19878'
+projecturl: 'https://mapsvla.github.io/'
 authors: '<strong>Chengyue Huang*</strong>, Mellon M. Zhang*, Robert Azarcon, Glen Chou, Zsolt Kira'
 header:
   thumbnail: thumbnails/maps.webp

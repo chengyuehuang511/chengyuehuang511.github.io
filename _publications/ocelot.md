@@ -6,6 +6,7 @@ excerpt: 'OCELOT learns object-centric 3D motion from video without action label
 # Listing date follows the CV revision; no public release date yet.
 date: 2026-11-19
 venue: 'In submission'
+projecturl: 'https://ocelot-robot.github.io/'
 authors: 'Mellon M. Zhang*, <strong>Chengyue Huang*</strong>, Zhang Xi-Jia, Shivam Aarya, Sunayna Singh, Zsolt Kira, Glen Chou, Richard Cheng'
 header:
   thumbnail: thumbnails/ocelot.webp

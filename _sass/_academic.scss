@@ -197,6 +197,7 @@ a:focus-visible { outline: 2px solid $link-color; outline-offset: 3px; }
 .publication-row__authors strong { color: $text-color; }
 .publication-row__venue { color: #58616d; }
 .publication-row__links a { font-size: inherit; }
+.publication-row__links { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 
 .publication-row__teaser { position: relative; }
 .publication-row__teaser img, .publication-row__teaser video {

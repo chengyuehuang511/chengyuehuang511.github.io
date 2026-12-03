@@ -6,6 +6,7 @@ excerpt: 'CAPEX uses execution experience to adapt when a foundation model obser
 date: 2026-09-26
 venue: 'In submission'
 paperurl: 'https://arxiv.org/abs/2609.33007'
+projecturl: 'https://capex-paper.github.io/'
 authors: 'Shivam Aarya, Zhang Xi-Jia, <strong>Chengyue Huang</strong>, Junhyun Kim, Huishu Xue, Hrishit Leen, Roman Yakunin, Animesh Garg, Zsolt Kira'
 header:
   thumbnail: thumbnails/capex.webp
