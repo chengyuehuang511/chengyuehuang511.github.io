@@ -8,6 +8,7 @@ venue: 'CAAI International Conference on Artificial Intelligence (CICAI)'
 paperurl: 'https://link.springer.com/chapter/10.1007/978-3-031-20500-2_19'
 authors: 'Yuzhou Nie*, <strong>Chengyue Huang*</strong>, Hailun Liang, Hongteng Xu'
 header:
+  thumbnail: thumbnails/aimi.webp
   teaser: AIMI_pic.png
 ---
 ![An illustration of our AIMI method.](/images/AIMI_pic.png)

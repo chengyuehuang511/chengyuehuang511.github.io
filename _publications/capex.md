@@ -8,6 +8,7 @@ venue: 'In submission'
 paperurl: 'https://arxiv.org/abs/2609.33007'
 authors: 'Shivam Aarya, Zhang Xi-Jia, <strong>Chengyue Huang</strong>, Junhyun Kim, Huishu Xue, Hrishit Leen, Roman Yakunin, Animesh Garg, Zsolt Kira'
 header:
+  thumbnail: thumbnails/capex.webp
   teaser: capex-teaser.png
 ---
 

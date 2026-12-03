@@ -8,6 +8,7 @@ date: 2026-11-19
 venue: 'In submission'
 authors: '<strong>Chengyue Huang</strong>, Jefferson Hernandez, Mellon M. Zhang, Zsolt Kira, Kushal Kafle'
 header:
+  thumbnail: thumbnails/densecritic.webp
   teaser: densecritic-teaser.png
 ---
 

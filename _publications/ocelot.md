@@ -8,6 +8,7 @@ date: 2026-11-19
 venue: 'In submission'
 authors: 'Mellon M. Zhang*, <strong>Chengyue Huang*</strong>, Zhang Xi-Jia, Shivam Aarya, Sunayna Singh, Zsolt Kira, Glen Chou, Richard Cheng'
 header:
+  thumbnail: thumbnails/ocelot.webp
   teaser: ocelot-teaser.png
 ---
 

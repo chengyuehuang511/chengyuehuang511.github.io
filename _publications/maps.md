@@ -8,6 +8,7 @@ venue: 'CVPR'
 paperurl: 'https://arxiv.org/abs/2511.19878'
 authors: '<strong>Chengyue Huang*</strong>, Mellon M. Zhang*, Robert Azarcon, Glen Chou, Zsolt Kira'
 header:
+  thumbnail: thumbnails/maps.webp
   teaser: maps.png
 ---
 ![An illustration of MAPS method.](/images/maps.png)

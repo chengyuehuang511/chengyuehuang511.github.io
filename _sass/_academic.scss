@@ -136,6 +136,29 @@ a:focus-visible { outline: 2px solid $link-color; outline-offset: 3px; }
 }
 .publication-years a:hover { background: #e5eef8; text-decoration: none; }
 
+@media (min-width: 768px) {
+  .publications-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 96px;
+    align-items: start;
+    gap: 2rem;
+  }
+  .publications-layout .publication-list { grid-column: 1; grid-row: 1; min-width: 0; }
+  .publication-years {
+    grid-column: 2;
+    grid-row: 1;
+    position: sticky;
+    top: 1.5rem;
+    flex-direction: column;
+    align-items: stretch;
+    flex-wrap: nowrap;
+    gap: 0.4rem;
+    margin: 0.75rem 0 0;
+  }
+  .publication-years span { margin: 0 0 0.25rem; }
+  .publication-years a { text-align: center; }
+}
+
 .publication-row, .selected-publications .publication-row {
   display: grid;
   grid-template-columns: 168px minmax(0, 1fr);
@@ -208,6 +231,7 @@ a:focus-visible { outline: 2px solid $link-color; outline-offset: 3px; }
   }
   .author__urls:before, .author__urls:after { display: none; }
   .author__urls li:first-child { flex-basis: 100%; }
+  .author__urls .author__semantic-scholar { flex-basis: 100%; }
   .author__urls a { padding: 0.15rem 0; margin: 0; }
 }
 
@@ -273,7 +297,28 @@ body { background: #f5f7fa; }
 .home-panel .publication-row:last-child { margin-bottom: 0; }
 .home-panel .selected-publications .publication-row { grid-template-columns: 152px minmax(0, 1fr); }
 .home-panel .selected-publications .publication-row__teaser { width: 152px; height: 95px; }
-.page__content .home-panel .news-scroll { margin-bottom: 0; padding: 0; border: 0; }
+.page__content .home-panel .news-scroll { max-height: 18rem; margin-bottom: 0; padding: 0; border: 0; }
+
+.news-year-group {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #e3e8ef;
+}
+.news-year-group:first-child { padding-top: 0; }
+.news-year-group:last-child { padding-bottom: 0; border: 0; }
+.news-year { margin: 0; font-size: 1rem; line-height: 1.5; color: #58616d; }
+.page__content .news-scroll .news-year-items { margin: 0; padding: 0; list-style: none; }
+.page__content .news-scroll .news-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 3ch;
+  gap: 0.75rem;
+  margin: 0 0 0.5rem;
+}
+.page__content .news-scroll .news-item:last-child { margin-bottom: 0; }
+.news-item__text p { margin: 0; }
+.news-month { text-align: right; font-size: 0.875rem; font-style: italic; color: #69727d; }
 
 .sidebar > div { padding: 1.1rem; }
 .author__avatar img { margin-left: auto; margin-right: auto; }

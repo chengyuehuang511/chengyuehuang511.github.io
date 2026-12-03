@@ -1,7 +1,9 @@
 {% include base_path %}
 {% assign publication = include.post | default: post %}
 
-{% if publication.header.teaser %}
+{% if publication.header.thumbnail %}
+  {% assign teaser = publication.header.thumbnail %}
+{% elsif publication.header.teaser %}
   {% assign teaser = publication.header.teaser %}
 {% else %}
   {% assign teaser = site.teaser %}
@@ -13,7 +15,8 @@
       <img
         src="{% if teaser contains '://' %}{{ teaser }}{% else %}{{ teaser | prepend: '/images/' | prepend: base_path }}{% endif %}"
         alt=""
-        loading="lazy">
+        loading="lazy"
+        decoding="async">
     </div>
   {% endif %}
 

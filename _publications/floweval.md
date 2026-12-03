@@ -8,6 +8,7 @@ venue: 'In submission'
 paperurl: 'https://arxiv.org/abs/2611.11650'
 authors: 'Zhang Xi-Jia, Roman Yakunin, Shivang Chopra, <strong>Chengyue Huang</strong>, Che Chen, Siddharth Karamcheti, Zsolt Kira'
 header:
+  thumbnail: thumbnails/floweval.webp
   teaser: floweval-teaser.jpg
 ---
 

@@ -8,6 +8,7 @@ venue: 'NeurIPS'
 paperurl: 'https://openreview.net/forum?id=4neqdBz8eG'
 authors: 'Junjiao Tian, <strong>Chengyue Huang</strong>, Zsolt Kira'
 header:
+  thumbnail: thumbnails/spd.webp
   teaser: spd.png
 ---
 ![An illustration of PowerEmbed method.](/images/spd.png)

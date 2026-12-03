@@ -4,9 +4,12 @@ title: "Publications"
 permalink: /publications/
 author_profile: false
 wide_archive: true
+mathjax: false
 ---
 
 {% include base_path %}
+
+<div class="publications-layout">
 
 <nav class="publication-years" aria-label="Jump to publication year">
   <span>Jump to year</span>
@@ -35,4 +38,6 @@ wide_archive: true
       {% include publication-row.html post=post %}
     {% endif %}
   {% endfor %}
+</div>
+
 </div>

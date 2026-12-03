@@ -8,6 +8,7 @@ venue: 'ICLR'
 paperurl: 'https://arxiv.org/abs/2502.15895'
 authors: '<strong>Chengyue Huang</strong>, Junjiao Tian, Brisa Maneechotesuwan, Shivang Chopra, Zsolt Kira'
 header:
+  thumbnail: thumbnails/digrap.webp
   teaser: digrap.png
 ---
 ![An illustration of DiGraP method.](/images/digrap.png)

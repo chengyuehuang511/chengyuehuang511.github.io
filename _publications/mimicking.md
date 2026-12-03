@@ -8,6 +8,7 @@ venue: 'ICCV-W'
 paperurl: 'https://arxiv.org/abs/2506.07936'
 authors: '<strong>Chengyue Huang*</strong>, Yuchen Zhu*, Sichen Zhu*, Jingyun Xiao, Moises Andrade, Shivang Chopra, Zsolt Kira'
 header:
+  thumbnail: thumbnails/mimicking.webp
   teaser: mimicking.jpg
 ---
 ![An illustration of Mimicking method.](/images/mimicking.jpg)

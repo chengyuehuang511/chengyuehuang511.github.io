@@ -8,6 +8,7 @@ venue: 'CVPR'
 paperurl: 'https://arxiv.org/abs/2505.21755'
 authors: '<strong>Chengyue Huang*</strong>, Brisa Maneechotesuwan*, Shivang Chopra, Zsolt Kira'
 header:
+  thumbnail: thumbnails/frames_vqa.webp
   teaser: vqa_pics.png
 ---
 ![An illustration of FRAMES-VQA method.](/images/vqa_pics.png)

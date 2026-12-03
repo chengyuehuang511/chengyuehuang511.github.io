@@ -1,0 +1,14 @@
+{% assign news_years = site.data.news | group_by: "year" %}
+{% for year in news_years %}
+  <div class="news-year-group">
+    <h3 class="news-year">{{ year.name }}</h3>
+    <ul class="news-year-items">
+      {% for item in year.items %}
+        <li class="news-item">
+          <div class="news-item__text">{{ item.text | markdownify }}</div>
+          <span class="news-month">{{ item.month }}</span>
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+{% endfor %}

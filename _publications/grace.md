@@ -9,6 +9,7 @@ award: 'Highlight'
 paperurl: 'https://arxiv.org/abs/2603.27139'
 authors: 'Shivang Chopra, Shaunak Halbe, <strong>Chengyue Huang</strong>, Brisa Maneechotesuwan, Zsolt Kira'
 header:
+  thumbnail: thumbnails/grace.webp
   teaser: GRACE_intro.png
 ---
 
