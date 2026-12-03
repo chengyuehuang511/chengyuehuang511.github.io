@@ -368,4 +368,14 @@ body { background: #f5f7fa; }
   .home-panel .selected-publications .publication-row__teaser { width: 88px; height: 55px; }
   .publication-card .publication-row { grid-template-columns: 88px minmax(0, 1fr); }
   .publication-card .publication-row__teaser { width: 88px; }
+  .publication-row__teaser .publication-row__venue {
+    right: 2px;
+    bottom: 2px;
+    max-width: calc(100% - 4px);
+    padding: 2px 3px;
+    border-radius: 2px;
+    font-size: 0.625rem;
+    line-height: 1.1;
+    white-space: nowrap;
+  }
 }
