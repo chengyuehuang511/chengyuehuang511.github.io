@@ -19,6 +19,8 @@ My research focuses on **post-training and evaluating vision–language models (
 
 <i class="fas fa-bullhorn" aria-hidden="true"></i> **I am actively seeking research internships for Spring and Summer 2027**, focusing on **post-training for VLMs and embodied foundation models, as well as agentic systems**. Please [get in touch](mailto:chuang475@gatech.edu) if there's a potential fit!
 
+You can find more details in my CV [here](https://drive.google.com/file/d/1FvLzf8ghS49VAfbjvkSiykhuq9hJTpna/view?usp=share_link).
+
 </div>
 
 During Summer and Fall 2026, I was a Research Scientist Intern at <img src="{{ 'images/logos/adobe.webp' | relative_url }}" alt="Adobe logo" class="logo"> [Adobe Research](https://research.adobe.com/), working with Dr. [Kushal Kafle](https://research.adobe.com/person/kushal-kafle/) on VLM-as-Judge.
@@ -26,8 +28,6 @@ During Summer and Fall 2026, I was a Research Scientist Intern at <img src="{{ '
 During Spring and Summer 2023, I was a Research Scientist Intern at <img src="{{ 'images/logos/microsoft.webp' | relative_url }}" alt="Microsoft logo" class="logo"> [Microsoft Research Asia](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/), working on AI4Science.
 
 I graduated with BS in Statistics from <img src="{{ 'images/logos/RUC.webp' | relative_url }}" alt="RUC logo" class="logo"> [Renmin University of China](https://en.ruc.edu.cn). I was fortunate to work with Prof. [Hongteng Xu](https://hongtengxu.github.io/) in Structured Data Science Lab (SDSL).
-
-You can find more details in my CV [here](https://drive.google.com/file/d/1FvLzf8ghS49VAfbjvkSiykhuq9hJTpna/view?usp=share_link).
 
 </div>
 
