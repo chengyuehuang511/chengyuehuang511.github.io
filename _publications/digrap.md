@@ -8,6 +8,11 @@ venue: 'ICLR'
 paperurl: 'https://arxiv.org/abs/2502.15895'
 authors: '<strong>Chengyue Huang</strong>, Junjiao Tian, Brisa Maneechotesuwan, Shivang Chopra, Zsolt Kira'
 header:
+  crop_position: "88% center"
+  full_figure: full/digrap.png
+  thumbnail_large: thumbnails/digrap-large.webp
+  thumbnail_large_width: 1600
+  thumbnail_large_height: 421
   thumbnail: thumbnails/digrap.webp
   teaser: digrap.png
 ---

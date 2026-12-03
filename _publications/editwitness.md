@@ -8,6 +8,11 @@ date: 2026-11-19
 venue: 'In submission'
 authors: 'Jefferson Hernandez, Luis Figueroa, <strong>Chengyue Huang</strong>, Gang Wu, Jing Shi, Simon Jenni, Handong Zhao, Scott Cohen, Zhihong Ding, Kushal Kafle, Vicente Ordonez'
 header:
+  crop_position: "left center"
+  full_figure: full/editwitness.png
+  thumbnail_large: thumbnails/editwitness-large.webp
+  thumbnail_large_width: 1600
+  thumbnail_large_height: 368
   thumbnail: thumbnails/editwitness.webp
   teaser: editwitness-teaser.png
 ---

@@ -8,6 +8,11 @@ venue: 'NeurIPS-W'
 paperurl: 'https://openreview.net/forum?id=DhICIwGint_'
 authors: 'Ningyuan Huang, Soledad Villar, Carey E. Priebe, Da Zheng, <strong>Chengyue Huang</strong>, Lin Yang, Vladimir Braverman'
 header:
+  crop_position: "center center"
+  full_figure: power_sign_pic.png
+  thumbnail_large: thumbnails/powerembed-large.webp
+  thumbnail_large_width: 1560
+  thumbnail_large_height: 984
   thumbnail: thumbnails/powerembed.webp
   teaser: power_sign_pic.png
 ---

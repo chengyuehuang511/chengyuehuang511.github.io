@@ -9,6 +9,11 @@ paperurl: 'https://arxiv.org/abs/2511.19878'
 projecturl: 'https://mapsvla.github.io/'
 authors: '<strong>Chengyue Huang*</strong>, Mellon M. Zhang*, Robert Azarcon, Glen Chou, Zsolt Kira'
 header:
+  crop_position: "left center"
+  full_figure: full/maps.png
+  thumbnail_large: thumbnails/maps-large.webp
+  thumbnail_large_width: 1600
+  thumbnail_large_height: 668
   thumbnail: thumbnails/maps.webp
   teaser: maps.png
 ---

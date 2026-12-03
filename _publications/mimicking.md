@@ -8,6 +8,11 @@ venue: 'ICCV-W'
 paperurl: 'https://arxiv.org/abs/2506.07936'
 authors: '<strong>Chengyue Huang*</strong>, Yuchen Zhu*, Sichen Zhu*, Jingyun Xiao, Moises Andrade, Shivang Chopra, Zsolt Kira'
 header:
+  crop_position: "right center"
+  full_figure: mimicking.jpg
+  thumbnail_large: thumbnails/mimicking-large.webp
+  thumbnail_large_width: 1600
+  thumbnail_large_height: 563
   thumbnail: thumbnails/mimicking.webp
   teaser: mimicking.jpg
 ---

@@ -9,6 +9,11 @@ venue: 'In submission'
 projecturl: 'https://ocelot-robot.github.io/'
 authors: 'Mellon M. Zhang*, <strong>Chengyue Huang*</strong>, Zhang Xi-Jia, Shivam Aarya, Sunayna Singh, Zsolt Kira, Glen Chou, Richard Cheng'
 header:
+  crop_position: "right center"
+  full_figure: full/ocelot.png
+  thumbnail_large: thumbnails/ocelot-large.webp
+  thumbnail_large_width: 1600
+  thumbnail_large_height: 625
   thumbnail: thumbnails/ocelot.webp
   teaser: ocelot-teaser.png
 ---

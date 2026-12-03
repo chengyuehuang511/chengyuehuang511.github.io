@@ -8,6 +8,11 @@ venue: 'NeurIPS'
 paperurl: 'https://openreview.net/forum?id=4neqdBz8eG'
 authors: 'Junjiao Tian, <strong>Chengyue Huang</strong>, Zsolt Kira'
 header:
+  crop_position: "right center"
+  full_figure: spd.png
+  thumbnail_large: thumbnails/spd-large.webp
+  thumbnail_large_width: 1600
+  thumbnail_large_height: 694
   thumbnail: thumbnails/spd.webp
   teaser: spd.png
 ---

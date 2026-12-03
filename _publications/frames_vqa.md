@@ -8,6 +8,11 @@ venue: 'CVPR'
 paperurl: 'https://arxiv.org/abs/2505.21755'
 authors: '<strong>Chengyue Huang*</strong>, Brisa Maneechotesuwan*, Shivang Chopra, Zsolt Kira'
 header:
+  crop_position: "left center"
+  full_figure: vqa_pics.png
+  thumbnail_large: thumbnails/frames_vqa-large.webp
+  thumbnail_large_width: 1600
+  thumbnail_large_height: 795
   thumbnail: thumbnails/frames_vqa.webp
   teaser: vqa_pics.png
 ---

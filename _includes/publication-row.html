@@ -8,22 +8,37 @@
 {% else %}
   {% assign teaser = site.teaser %}
 {% endif %}
+{% assign full_figure = publication.header.full_figure | default: publication.header.teaser %}
+{% if publication.header.thumbnail_large %}
+  {% assign desktop_image_width = publication.header.thumbnail_large_width | times: 105 | divided_by: publication.header.thumbnail_large_height %}
+  {% assign mobile_image_width = publication.header.thumbnail_large_width | times: 55 | divided_by: publication.header.thumbnail_large_height %}
+  {% if desktop_image_width < 168 %}{% assign desktop_image_width = 168 %}{% endif %}
+  {% if mobile_image_width < 88 %}{% assign mobile_image_width = 88 %}{% endif %}
+{% endif %}
 
 <article class="publication-row" itemscope itemtype="http://schema.org/ScholarlyArticle">
   {% if teaser %}
-    <div class="publication-row__teaser">
+    <div class="publication-row__teaser" style="--teaser-position: {{ publication.header.crop_position | default: 'center center' }};">
       {% if publication.header.video %}
+      <a class="publication-row__figure-link" href="{{ publication.header.video_full | default: publication.header.video | relative_url }}" target="_blank" rel="noopener" aria-label="Open full demonstration for {{ publication.title | escape }}">
       <video
         data-lazy-video="{{ publication.header.video | relative_url }}"
-        poster="{% if teaser contains '://' %}{{ teaser }}{% else %}{{ teaser | prepend: '/images/' | prepend: base_path }}{% endif %}"
+        poster="{% if full_figure contains '://' %}{{ full_figure }}{% else %}{{ full_figure | prepend: '/images/' | prepend: base_path }}{% endif %}"
         aria-label="{{ publication.title | escape }} demonstration"
         muted loop playsinline preload="none"></video>
+      </a>
       {% else %}
+      <a class="publication-row__figure-link image-popup" href="{% if full_figure contains '://' %}{{ full_figure }}{% else %}{{ full_figure | prepend: '/images/' | prepend: base_path }}{% endif %}" aria-label="View full figure for {{ publication.title | escape }}">
       <img
         src="{% if teaser contains '://' %}{{ teaser }}{% else %}{{ teaser | prepend: '/images/' | prepend: base_path }}{% endif %}"
+        {% if publication.header.thumbnail_large %}
+        srcset="{{ teaser | prepend: '/images/' | prepend: base_path }} 512w, {{ publication.header.thumbnail_large | prepend: '/images/' | prepend: base_path }} {{ publication.header.thumbnail_large_width }}w"
+        sizes="(max-width: 600px) {{ mobile_image_width }}px, {{ desktop_image_width }}px"
+        {% endif %}
         alt=""
         loading="lazy"
         decoding="async">
+      </a>
       {% endif %}
       {% if publication.venue %}
         <span class="publication-row__venue">

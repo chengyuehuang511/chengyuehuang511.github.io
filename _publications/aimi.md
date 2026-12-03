@@ -9,6 +9,11 @@ venue_short: 'CICAI'
 paperurl: 'https://link.springer.com/chapter/10.1007/978-3-031-20500-2_19'
 authors: 'Yuzhou Nie*, <strong>Chengyue Huang*</strong>, Hailun Liang, Hongteng Xu'
 header:
+  crop_position: "center center"
+  full_figure: AIMI_pic.png
+  thumbnail_large: thumbnails/aimi-large.webp
+  thumbnail_large_width: 1600
+  thumbnail_large_height: 758
   thumbnail: thumbnails/aimi.webp
   teaser: AIMI_pic.png
 ---

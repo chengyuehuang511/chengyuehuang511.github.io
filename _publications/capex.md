@@ -9,6 +9,11 @@ paperurl: 'https://arxiv.org/abs/2609.33007'
 projecturl: 'https://capex-paper.github.io/'
 authors: 'Shivam Aarya, Zhang Xi-Jia, <strong>Chengyue Huang</strong>, Junhyun Kim, Huishu Xue, Hrishit Leen, Roman Yakunin, Animesh Garg, Zsolt Kira'
 header:
+  crop_position: "center center"
+  full_figure: full/capex.png
+  thumbnail_large: thumbnails/capex-large.webp
+  thumbnail_large_width: 1600
+  thumbnail_large_height: 1059
   thumbnail: thumbnails/capex.webp
   teaser: capex-teaser.png
 ---

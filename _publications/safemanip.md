@@ -8,6 +8,11 @@ venue: 'In submission'
 paperurl: 'https://arxiv.org/abs/2605.12386'
 authors: '<strong>Chengyue Huang*</strong>, Khang Vo Huynh*, Mellon M. Zhang, Sebastian Elbaum, Zsolt Kira, Lu Feng'
 header:
+  crop_position: "center center"
+  full_figure: full/safemanip.png
+  thumbnail_large: thumbnails/safemanip-large.webp
+  thumbnail_large_width: 1600
+  thumbnail_large_height: 643
   thumbnail: thumbnails/safemanip.webp
   teaser: SafeManip-teaser.png
 ---
