@@ -261,7 +261,6 @@ a:focus-visible { outline: 2px solid $link-color; outline-offset: 3px; }
   }
   .author__urls:before, .author__urls:after { display: none; }
   .author__urls li:first-child { flex-basis: 100%; }
-  .author__urls .author__semantic-scholar { flex-basis: 100%; }
   .author__urls a { padding: 0.15rem 0; margin: 0; }
 }
 
