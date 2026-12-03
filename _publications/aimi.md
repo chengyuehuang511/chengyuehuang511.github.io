@@ -5,6 +5,7 @@ permalink: /publications/aimi
 excerpt: 'This paper is about Adversarial and Implicit Modality Imputation with multi-modal representation learning via auto-encoding, clustering based on CPM-Net, adversarial networks and a feedback loop to resolve the modality-missing issue with application to UK Biobank database.'
 date: 2022-08-15
 venue: 'CAAI International Conference on Artificial Intelligence (CICAI)'
+venue_short: 'CICAI'
 paperurl: 'https://link.springer.com/chapter/10.1007/978-3-031-20500-2_19'
 authors: 'Yuzhou Nie*, <strong>Chengyue Huang*</strong>, Hailun Liang, Hongteng Xu'
 header:

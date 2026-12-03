@@ -1,0 +1,13 @@
+---
+layout: default
+---
+
+<div id="main" role="main">
+  <div class="publications-layout">
+    {% include publication-years.html %}
+    <section class="publication-card" aria-labelledby="publications-title">
+      <h1 class="page__title" id="publications-title">{{ page.title }}</h1>
+      {{ content }}
+    </section>
+  </div>
+</div>

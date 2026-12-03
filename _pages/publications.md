@@ -1,28 +1,13 @@
 ---
-layout: archive
+layout: publications
 title: "Publications"
 permalink: /publications/
 author_profile: false
-wide_archive: true
 mathjax: false
+publication_videos: true
 ---
 
 {% include base_path %}
-
-<div class="publications-layout">
-
-<nav class="publication-years" aria-label="Jump to publication year">
-  <span>Jump to year</span>
-  {% assign publications_by_date = site.publications | sort: "date" | reverse %}
-  {% assign previous_nav_year = "" %}
-  {% for publication in publications_by_date %}
-    {% assign nav_year = publication.date | date: "%Y" %}
-    {% if nav_year != previous_nav_year %}
-      <a href="#year-{{ nav_year }}">{{ nav_year }}</a>
-      {% assign previous_nav_year = nav_year %}
-    {% endif %}
-  {% endfor %}
-</nav>
 
 <div class="publication-list">
   {% assign current_year = "" %}
@@ -38,6 +23,4 @@ mathjax: false
       {% include publication-row.html post=post %}
     {% endif %}
   {% endfor %}
-</div>
-
 </div>

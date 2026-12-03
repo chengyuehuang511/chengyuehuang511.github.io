@@ -35,7 +35,7 @@ You can find more details in my CV [here](https://drive.google.com/file/d/1FvLzf
 
 News
 ------
-<div class="news-scroll" tabindex="0" role="region" aria-label="News updates">
+<div class="news-timeline">
   {% include news.html %}
 </div>
 

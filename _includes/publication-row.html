@@ -12,11 +12,24 @@
 <article class="publication-row" itemscope itemtype="http://schema.org/ScholarlyArticle">
   {% if teaser %}
     <div class="publication-row__teaser">
+      {% if publication.header.video %}
+      <video
+        data-lazy-video="{{ publication.header.video | relative_url }}"
+        poster="{% if teaser contains '://' %}{{ teaser }}{% else %}{{ teaser | prepend: '/images/' | prepend: base_path }}{% endif %}"
+        aria-label="{{ publication.title | escape }} demonstration"
+        muted loop playsinline preload="none"></video>
+      {% else %}
       <img
         src="{% if teaser contains '://' %}{{ teaser }}{% else %}{{ teaser | prepend: '/images/' | prepend: base_path }}{% endif %}"
         alt=""
         loading="lazy"
         decoding="async">
+      {% endif %}
+      {% if publication.venue %}
+        <span class="publication-row__venue">
+          {% if publication.venue == 'In submission' %}In submission{% else %}{{ publication.venue_short | default: publication.venue }} {{ publication.date | date: "%Y" }}{% endif %}
+        </span>
+      {% endif %}
     </div>
   {% endif %}
 
@@ -27,11 +40,7 @@
       <p class="publication-row__authors" itemprop="author">{{ publication.authors }}</p>
     {% endif %}
 
-    <p class="publication-row__venue">
-      {% if publication.venue %}{{ publication.venue }}{% endif %}
-      {% if publication.date %}{% if publication.venue %} {% endif %}{{ publication.date | date: "%Y" }}{% endif %}
-      {% if publication.award %}, <span class="publication-row__award">{{ publication.award }}</span>{% endif %}
-    </p>
+    {% if publication.award %}<p class="publication-row__award">{{ publication.award }}</p>{% endif %}
 
     {% if publication.paperurl %}
       <p class="publication-row__links">
