@@ -3,11 +3,16 @@ permalink: /
 title: "About me"
 excerpt: "About me"
 author_profile: true
+hide_title: true
 ---
+
+<div class="home-panel home-panel--about" markdown="1">
+
+# About me
 
 I am a fourth-year Ph.D. Student in the Robotics Perception and Learning Lab (RIPL) at <img src="{{ 'images/gt.png' | relative_url }}" alt="Georgia Tech logo" class="logo"> [Georgia Tech](https://ml.gatech.edu/), advised by Prof. [Zsolt Kira](https://faculty.cc.gatech.edu/~zk15/).
 
-My research focuses on post-training and evaluating vision–language models (VLMs) and embodied foundation models, with an emphasis on robustness, generalization, and reliability. I study how these models adapt to new tasks and environments, and how to evaluate their capabilities and behavior. My interests include robust fine-tuning, reasoning, VLM-as-judge, robotic manipulation and planning, and agentic systems.
+My research focuses on **post-training and evaluating** vision–language models (VLMs) and embodied foundation models, with an emphasis on **robustness, generalization, and reliability**. I study how these models adapt to new tasks and environments, and how to evaluate their capabilities and behavior. My interests include <span class="research-keywords">robust fine-tuning, reasoning, VLM-as-judge, robotic manipulation and planning, and agentic systems</span>.
 
 <div class="notice--info" markdown="1">
 
@@ -23,8 +28,12 @@ I graduated with BS in Statistics from <img src="{{ 'images/RUC.png' | relative_
 
 You can find more details in my CV [here](https://drive.google.com/file/d/1FvLzf8ghS49VAfbjvkSiykhuq9hJTpna/view?usp=share_link).
 
+</div>
+
+<div class="home-panel" markdown="1">
+
 News
-======
+------
 <div class="news-scroll" markdown="1">
 
 - [2026.05] I will be joining <img src="{{ 'images/adobe.png' | relative_url }}" alt="Adobe logo" class="logo"> [Adobe Research](https://research.adobe.com/) as a Research Scientist Intern, working with Dr. [Kushal Kafle](https://research.adobe.com/person/kushal-kafle/) on VLM-as-Judge! See you in Bay Area!
@@ -40,8 +49,15 @@ News
 
 </div>
 
-Selected Publications
-======
+</div>
+
+<div class="home-panel" markdown="1">
+
+<div class="home-panel__heading">
+  <h2 id="selected-publications">Selected Publications</h2>
+  <a href="{{ '/publications/' | relative_url }}">View all publications</a>
+</div>
+
 <div class="selected-publications">
   {% assign selected_publications = "densecritic,ocelot,safemanip,maps,frames_vqa,digrap" | split: "," %}
   {% for selected_slug in selected_publications %}
@@ -51,4 +67,6 @@ Selected Publications
       {% include publication-row.html post=selected_post %}
     {% endif %}
   {% endfor %}
+</div>
+
 </div>
