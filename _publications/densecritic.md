@@ -6,6 +6,7 @@ excerpt: 'DenseCritic evaluates whether multimodal judges can discover and expla
 # Listing date follows the CV revision; no public release date yet.
 date: 2026-11-19
 venue: 'In submission'
+projecturl: 'https://chengyuehuang511.github.io/densecritic/'
 authors: '<strong>Chengyue Huang</strong>, Jefferson Hernandez, Mellon M. Zhang, Zsolt Kira, Kushal Kafle'
 header:
   crop_position: "left center"
