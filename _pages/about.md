@@ -62,5 +62,5 @@ News
 </div>
 
 <div class="homepage-visitors" aria-label="Visitor map">
-  {% include visitor-map.html %}
+  {% include visitor-map.html show_map=true %}
 </div>

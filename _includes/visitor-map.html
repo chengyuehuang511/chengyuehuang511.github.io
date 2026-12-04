@@ -1,1 +1,9 @@
-<script type="text/javascript" id="clustrmaps" async src="https://clustrmaps.com/map_v2.js?cl=ffffff&amp;w=300&amp;t=tt&amp;d=yxhIRssPoipn0fFMtKwvp8zyMqCWiw8NZISKCrOiido"></script>
+{% if include.show_map %}
+<div class="homepage-visitors__fallback">
+  <img src="https://www.clustrmaps.com/map_v2.png?d=yxhIRssPoipn0fFMtKwvp8zyMqCWiw8NZISKCrOiido&amp;cl=ffffff&amp;w=300" width="300" alt="Map of recorded visitor locations" loading="lazy" onerror="if (!this.dataset.retried) { this.dataset.retried = 'true'; this.src = this.src.replace('https://www.clustrmaps.com/', 'https://clustrmaps.com/'); } else { this.hidden = true; this.nextElementSibling.hidden = false; }">
+  <p class="homepage-visitors__unavailable" hidden>Visitor map temporarily unavailable.</p>
+</div>
+{% endif %}
+<div hidden aria-hidden="true">
+  <script type="text/javascript" id="clustrmaps" async src="https://clustrmaps.com/map_v2.js?cl=ffffff&amp;w=300&amp;t=tt&amp;d=yxhIRssPoipn0fFMtKwvp8zyMqCWiw8NZISKCrOiido"></script>
+</div>

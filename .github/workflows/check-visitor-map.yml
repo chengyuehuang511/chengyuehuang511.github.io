@@ -1,0 +1,40 @@
+name: Check visitor map image
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch existing public map
+        run: |
+          mkdir -p visitor-map-check
+          python - <<'PY'
+          import datetime, hashlib, json, urllib.request
+          from pathlib import Path
+          folder = Path('visitor-map-check')
+          results = []
+          for host in ['www.clustrmaps.com', 'clustrmaps.com']:
+              url = 'https://' + host + '/map_v2.png?d=yxhIRssPoipn0fFMtKwvp8zyMqCWiw8NZISKCrOiido&cl=ffffff&w=300'
+              try:
+                  with urllib.request.urlopen(url, timeout=25) as response:
+                      data = response.read()
+                      result = {'host': host, 'status': response.status, 'content_type': response.headers.get('Content-Type'), 'bytes': len(data)}
+                  if data.startswith(b'\x89PNG\r\n\x1a\n'):
+                      (folder / 'map.png').write_bytes(data)
+                      result['sha256'] = hashlib.sha256(data).hexdigest()
+                      result['retrieved_at'] = datetime.datetime.now(datetime.timezone.utc).isoformat()
+                      results.append(result)
+                      break
+                  results.append(result)
+              except Exception as error:
+                  results.append({'host': host, 'error': str(error)})
+          (folder / 'results.json').write_text(json.dumps(results, indent=2))
+          print(json.dumps(results, indent=2))
+          PY
+      - name: Save diagnostic result
+        uses: actions/upload-artifact@v4
+        with:
+          name: visitor-map-check
+          path: visitor-map-check
