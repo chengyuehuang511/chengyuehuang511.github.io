@@ -60,3 +60,7 @@ News
 </div>
 
 </div>
+
+<div class="homepage-visitors" aria-label="Visitor map">
+  {% include visitor-map.html %}
+</div>

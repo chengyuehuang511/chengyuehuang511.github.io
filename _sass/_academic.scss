@@ -322,6 +322,8 @@ body { background: #f5f7fa; }
 }
 .home-panel__heading h2 { margin: 0; padding: 0; border: 0; font-size: 1.3rem; }
 .home-panel__heading a { font-size: 0.875rem; }
+.homepage-visitors { width: 300px; max-width: 100%; margin: 1.5rem auto 0; }
+.homepage-visitors > *, .homepage-visitors img, .homepage-visitors iframe { max-width: 100%; }
 .home-panel .selected-publications { margin-top: 0; }
 .home-panel .publication-row:last-child { margin-bottom: 0; }
 .home-panel .selected-publications .publication-row { grid-template-columns: 152px minmax(0, 1fr); }

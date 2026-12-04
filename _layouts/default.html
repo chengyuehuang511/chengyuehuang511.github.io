@@ -18,7 +18,9 @@ layout: compress
 
     {{ content }}
 
-    <script type='text/javascript' id='clustrmaps' async src='//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=300&t=tt&d=yxhIRssPoipn0fFMtKwvp8zyMqCWiw8NZISKCrOiido'></script>
+    {% unless page.url == "/" %}
+      <div hidden aria-hidden="true">{% include visitor-map.html %}</div>
+    {% endunless %}
 
     <div class="page__footer">
       <footer>
