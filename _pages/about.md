@@ -61,6 +61,8 @@ News
 
 </div>
 
+{% if site.visitor_map_enabled %}
 <div class="homepage-visitors" aria-label="Visitor map">
   {% include visitor-map.html show_map=true %}
 </div>
+{% endif %}

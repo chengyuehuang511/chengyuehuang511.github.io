@@ -18,9 +18,9 @@ layout: compress
 
     {{ content }}
 
-    {% unless page.url == "/" %}
+    {% if site.visitor_map_enabled and page.url != "/" %}
       <div hidden aria-hidden="true">{% include visitor-map.html %}</div>
-    {% endunless %}
+    {% endif %}
 
     <div class="page__footer">
       <footer>
